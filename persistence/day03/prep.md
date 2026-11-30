@@ -214,5 +214,24 @@ So the main differnce between javascript and type script is that type script is 
 5. manage ui state with react 
 
 
+#### What is observability : 
+
+Ans : Understanding the internal health, behaviour of the application by analyzing the output logs, CPU usages 
+
+There are three pillar of observability 
+
+1. Logs : 
+what is happeding inside the application. Like some API errors. 
+2. Matrics : usages of resources like CPU usage, Memory usage
+it  define how the application is efficent. 
+3. Tracks : tracks the user request inside the application. 
+
+
+Aws observability : 
+
+1. claud watch : log, metrices
+2. Aws-x-rays : distributed tracing 
+3. Cloud Trail : AWS account and API activity audititing 
+4. Open telemetry : collect telemetry data 
 
 
