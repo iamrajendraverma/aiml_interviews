@@ -1,6 +1,8 @@
 from data import customers
 from http_client import active_customers,customers_by_city,inactive_customers,get_customers,customer
 from model import Customer
+import asyncio
+
 
 from fastapi import FastAPI,HTTPException
 
@@ -12,7 +14,9 @@ def root():
     return {"message": "Hello from aiml-interviews!"}
 
 @app.get("/customers")
-def get_cus():
+async def get_cus():
+    await asyncio.sleep(3)
+
     return get_customers(customers)
     
 @app.get("/customers/active")
@@ -36,9 +40,9 @@ def create_customer(customer: Customer):
         "active":customer.active
     }
     customers.append(new_customer)
-    return  {
-        "message": "Customer added successfully",
-        "customer": new_customer
+    return {
+        "message": "Customer created",
+        "customer": customer
     }
 
 
